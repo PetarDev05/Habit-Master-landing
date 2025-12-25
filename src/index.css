@@ -1,79 +1,23 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
 
 @import "tailwindcss";
 
 :root {
-  /* ========= GLOBAL ========= */
-  --font-main: "Inter", system-ui, sans-serif;
+  --font-main: "Poppins";
 
-  /* ========= THEME 01 – neon ========= */
-  --neon-bg: #0b0b12;
-  --neon-heading: #f5f3ff;
-  --neon-text: #c4b5fd;
-  --neon-primary: #8b5cf6;
+  --bg: #000000;
+  --heading: #fff;
+  --text: #dbdbdb;
+  --primary: #1e27e0;
+ 
+  --background03-dark: #1A1A2E;
+  --primary03-dark: #8B80FF;
+}
 
-  /* ========= THEME 02 – deep ========= */
-  --deep-bg: #0f172a;
-  --deep-heading: #fafafa;
-  --deep-text: #d1d5db;
-  --deep-primary: #7c3aed;
-
-  /* ========= THEME 03 – node ========= */
-  --node-bg: #111827;
-  --node-heading: #ffffff;
-  --node-text: #9ca3af;
-  --node-primary: #a855f7;
-
-  /* ========= THEME 04 – muted ========= */
-  --muted-bg: #0a0a0f;
-  --muted-heading: #ede9fe;
-  --muted-text: #c7d2fe;
-  --muted-primary: #6d28d9;
-
-  /* ========= THEME 05 – future ========= */
-  --future-bg: #0b0e14;
-  --future-heading: #f9fafb;
-  --future-text: #d8b4fe;
-  --future-primary: #9333ea;
-
-  /* ========= THEME 06 – calm ========= */
-  --calm-bg: #020617;
-  --calm-heading: #f1f5f9;
-  --calm-text: #cbd5e1;
-  --calm-primary: #7e5bef;
-
-  /* ========= THEME 07 – premium ========= */
-  --premium-bg: #0c0c0d;
-  --premium-heading: #ffffff;
-  --premium-text: #e5e7eb;
-  --premium-primary: #9f7aea;
-
-  /* ========= THEME 08 – graphite ========= */
-  --graphite-bg: #020617;
-  --graphite-heading: #f8fafc;
-  --graphite-text: #94a3b8;
-  --graphite-primary: #8b5cf6;
-
-  /* ========= THEME 09 – cyber ========= */
-  --cyber-bg: #0f0f1a;
-  --cyber-heading: #ffffff;
-  --cyber-text: #d1d5db;
-  --cyber-primary: #a78bfa;
-
-  /* ========= THEME 10 – minimal ========= */
-  --minimal-bg: #050505;
-  --minimal-heading: #f9fafb;
-  --minimal-text: #9ca3af;
-  --minimal-primary: #7c4dff;
-
-
-  --bg: var(--graphite-bg);
-  --heading: var(--graphite-heading);
-  --text: var(--graphite-text);
-  --primary: var(--graphite-primary);
+@theme {
+  --shadow-inside: inset 0px 0px 30px 10px var(--primary);
 }
 
 * {
   font-family: var(--font-main);
 }
-
