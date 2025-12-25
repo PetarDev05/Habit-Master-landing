@@ -10,7 +10,7 @@ const Header = () => {
         <li className="cursor-pointer">Contact</li>
       </ul>
       <div className="flex flex-row items-center gap-5">
-        <button className="py-1 px-4 rounded-md bg-(--primary) cursor-pointer">
+        <button className="py-1.5 px-5 text-sm rounded-sm bg-(--primary) cursor-pointer">
           Join wait list
         </button>
         
