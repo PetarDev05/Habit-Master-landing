@@ -9,13 +9,23 @@
   --heading: #fff;
   --text: #dbdbdb;
   --primary: #1e27e0;
- 
-  --background03-dark: #1A1A2E;
-  --primary03-dark: #8B80FF;
+  --input-gray: #191919;
+
+  --yellow: #f59e0b;
+  --pink: #d946ef;
+  --blue: #3b82f6;
 }
 
 @theme {
-  --shadow-inside: inset 0px 0px 30px 10px var(--primary);
+  --shadow-yellow: inset 0px 0px 25px 7px var(--yellow)
+}
+
+@theme {
+  --shadow-pink: inset 0px 0px 25px 7px var(--pink)
+}
+
+@theme {
+  --shadow-blue: inset 0px 0px 25px 7px var(--blue)
 }
 
 * {

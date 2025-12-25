@@ -6,11 +6,12 @@ import {
   TailwindCSS,
   ViteJS,
 } from "developer-icons";
+import { LuSendHorizontal } from "react-icons/lu";
 
 const CTA = () => {
   return (
     <div className="flex-1 flex flex-col items-start justify-between gap-5 ">
-      <p className="w-fit text-7xl text-transparent bg-clip-text font-bold bg-linear-to-r from-yellow-500 via-fuchsia-500 to-blue-500">
+      <p className="w-fit text-7xl text-transparent bg-clip-text font-bold bg-linear-to-r from-(--yellow) via-(--pink) to-(--blue)">
         Master your habits
       </p>
       <p className="text-xl text-(--text)">
@@ -31,6 +32,19 @@ const CTA = () => {
           <ViteJS className="w-7" />
           <TailwindCSS className="w-7" />
         </div>
+      </div>
+      <div className="flex flex-col items-start text-(--heading) gap-3">
+        <p className="text-xl">Get notified about release!</p>
+        <div className="flex flex-row items-center gap-5 h-14 p-1 bg-(--input-gray)  rounded-full">
+        <input
+          type="email"
+          className="h-full rounded-full px-4"
+          placeholder="Enter your email"
+        />
+        <button className="h-full w-12 bg-(--primary) rounded-full flex items-center justify-center cursor-pointer">
+          <LuSendHorizontal className="text-2xl" />
+        </button>
+      </div>
       </div>
     </div>
   );
