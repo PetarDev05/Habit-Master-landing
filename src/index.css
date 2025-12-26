@@ -28,6 +28,10 @@
   --shadow-blue: inset 0px 0px 25px 7px var(--blue)
 }
 
+body {
+  padding-top: 72px;
+}
+
 
 * {
   font-family: var(--font-main);

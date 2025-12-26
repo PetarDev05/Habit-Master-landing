@@ -7,11 +7,11 @@ import { useState } from "react";
 const App = () => {
   const [showMenu, setShowMenu] = useState(false);
   return (
-    <div className="relative w-full min-h-screen bg-(--bg) overflow-hidden flex flex-col">
+    <div className=" w-full min-h-screen bg-(--bg) overflow-hidden flex flex-col">
       <Header showMenu={showMenu} setShowMenu={setShowMenu} />
       <Menu showMenu={showMenu} />
       <Hero />
-      {/* <Footer /> */}
+      <Footer />
     </div>
   );
 };

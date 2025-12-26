@@ -3,7 +3,7 @@ import { IoClose } from "react-icons/io5";
 
 const Header = ({ showMenu, setShowMenu }) => {
   return (
-    <header className="w-full p-5 text-(--heading) flex flex-row items-center justify-between z-30 bg-(--bg)">
+    <header className="fixed top-0 w-full p-5 text-(--heading) flex flex-row items-center justify-between z-30 bg-(--bg)">
       <p className="font-semibold text-2xl backdrop-blur-xl ">Habit Master</p>
       <ul className="flex flex-row items-center gap-7 max-[700px]:hidden">
         <li className="cursor-pointer">Features</li>
