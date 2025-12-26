@@ -17,15 +17,14 @@ const Features = () => {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2  w-80 rotate-75 h-80 shadow-pink rounded-2xl"></div>
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2  w-80 h-80 shadow-blue rounded-2xl"></div>
 
-      <div className="w-40 h-40 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-2 aspect-square rounded-full z-20">
-        <FaBook className="text-(--heading) text-3xl absolute top-1/2 left-0 -translate-x-1/2 -translate-y-1/2" />
+      <div className="w-40 h-40 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center justify-center gap-2 aspect-square rounded-full z-20">
         <IoMdCheckmarkCircleOutline className="text-(--heading) text-3xl absolute top-1/8 left-1/8 -translate-x-1/2 -translate-y-1/2" />
         <LuSunMedium className="text-(--heading) text-3xl absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2" />
-        <IoGridOutline className="text-(--heading) text-3xl absolute top-1/8 left-7/8 -translate-x-1/2 -translate-y-1/2" />
-        <LuDumbbell className="text-(--heading) text-3xl absolute top-1/2 left-full -translate-x-1/2 -translate-y-1/2" />
+        <FaBook className="text-(--heading) text-3xl absolute top-1/8 left-7/8 -translate-x-1/2 -translate-y-1/2" />
         <TbClipboardData className="text-(--heading) text-3xl absolute top-7/8 left-7/8 -translate-x-1/2 -translate-y-1/2" />
         <IoMoonOutline className="text-(--heading) text-3xl absolute top-full left-1/2 -translate-x-1/2 -translate-y-1/2" />
-        <FaBottleWater className="text-(--heading) text-3xl absolute top-7/8 left-1/8 -translate-x-1/2 -translate-y-1/2" />
+        <LuDumbbell className="text-(--heading) text-3xl absolute top-7/8 left-1/8 -translate-x-1/2 -translate-y-1/2" />
+        <p className="text-(--heading) text-xl text-center">Comming soon</p>
       </div>
     </div>
   );
