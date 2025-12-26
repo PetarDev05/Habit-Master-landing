@@ -6,9 +6,9 @@ import { BsLinkedin } from "react-icons/bs";
 
 const Footer = () => {
   return (
-    <div className="w-full flex flex-col items-center justify-between gap-10 p-5 text-(--heading)">
+    <div className="w-full flex flex-col min-[1000px]:flex-row items-center justify-between gap-10 p-5 text-(--heading) min-[1000px]:p-8">
       <p className="text-sm">Building a better way to track habits.</p>
-      <div className="flex flex-col items-center gap-5 text-sm">
+      <div className="flex flex-col items-center gap-5 text-sm sm:flex-row">
         <p className="">Terms of service</p>
         <p className="">Privacy policy</p>
         <p className="">&copy; All rights reserved. 2026 </p>
