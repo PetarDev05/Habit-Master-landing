@@ -8,8 +8,30 @@ import {
 } from "developer-icons";
 import { LuSendHorizontal } from "react-icons/lu";
 import { motion } from "motion/react";
+import { useState } from "react";
 
-const CTA = () => {
+const CTA = ({ setShowNotfication }) => {
+  const [input, setInput] = useState("");
+  const [disabled, setDisabled] = useState(false);
+
+  const sendNotification = () => {
+    if (!input) {
+      return;
+    }
+    setDisabled(true);
+    setShowNotfication(true);
+    setTimeout(() => {
+      setShowNotfication(false);
+      setDisabled(false);
+    }, 4000);
+    setInput("");
+  };
+
+  const handleChange = (e) => {
+    const { value } = e.target;
+    setInput(value);
+  };
+
   return (
     <motion.div
       initial={{ opacity: 0, x: -50 }}
@@ -49,10 +71,17 @@ const CTA = () => {
         <div className="flex flex-row items-center gap-5 h-14 p-1 bg-(--input-gray)  rounded-full">
           <input
             type="email"
+            onChange={handleChange}
+            value={input}
+            required
             className="h-full rounded-full px-4 max-[500px]:w-40"
             placeholder="Enter your email"
           />
-          <button className="h-full w-12 bg-(--primary) rounded-full flex items-center justify-center cursor-pointer">
+          <button
+            onClick={sendNotification}
+            disabled={disabled}
+            className="h-full w-12 bg-(--primary) rounded-full flex items-center justify-center cursor-pointer"
+          >
             <LuSendHorizontal className="text-2xl" />
           </button>
         </div>

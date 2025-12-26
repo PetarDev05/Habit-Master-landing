@@ -11,6 +11,7 @@ const Announcement = () => {
     <motion.div
       initial={{ opacity: 0, x: 50 }}
       whileInView={{ opacity: 1, x: 0 }}
+      viewport={{ once: true, amount: 0.5 }}
       transition={{ duration: 0.8, ease: "easeInOut" }}
       className="relative h-100 min-[500px]:h-130 min-[1000px]:flex-1"
     >
@@ -72,6 +73,7 @@ const Announcement = () => {
       <motion.div
         initial={{ opacity: 0, scale: 0.7 }}
         whileInView={{ opacity: 1, scale: 1 }}
+        viewport={{ once: true, amount: 0.5 }}
         transition={{ duration: 0.8, ease: "easeInOut", delay: 0.8 }}
         className="w-25 h-25 min-[500px]:w-40 min-[500px]:h-40 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center justify-center gap-2 aspect-square rounded-full z-20"
       >

@@ -1,7 +1,7 @@
 const Menu = ({ showMenu }) => {
   return (
     <div
-      className={`fixed  w-full flex flex-col items-center justify-center text-(--heading) gap-3 z-25 bg-(--bg) transition-all duration-300 min-[700px]:hidden ${
+      className={`fixed w-full flex flex-col items-center justify-center text-(--heading) gap-3 z-25 bg-(--bg) transition-all duration-300 min-[700px]:hidden ${
         showMenu ? "translate-y-0" : "-translate-y-full"
       }`}
     >
