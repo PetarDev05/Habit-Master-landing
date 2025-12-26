@@ -28,6 +28,7 @@
   --shadow-blue: inset 0px 0px 25px 7px var(--blue)
 }
 
+
 * {
   font-family: var(--font-main);
 }

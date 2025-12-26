@@ -1,13 +1,11 @@
 import { FaBook } from "react-icons/fa";
 import { IoMdCheckmarkCircleOutline } from "react-icons/io";
-import { FaBottleWater } from "react-icons/fa6";
-import { IoGridOutline } from "react-icons/io5";
 import { LuDumbbell } from "react-icons/lu";
 import { TbClipboardData } from "react-icons/tb";
 import { LuSunMedium } from "react-icons/lu";
 import { IoMoonOutline } from "react-icons/io5";
 
-const Features = () => {
+const Announcement = () => {
   return (
     <div className="relative flex-1">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2  w-80 rotate-15 h-80 shadow-yellow rounded-2xl"></div>
@@ -30,4 +28,4 @@ const Features = () => {
   );
 };
 
-export default Features;
+export default Announcement;

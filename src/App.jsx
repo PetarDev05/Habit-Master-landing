@@ -1,14 +1,17 @@
 import Header from "./components/Header.jsx";
 import Hero from "./components/Hero.jsx";
 import Footer from "./components/Footer.jsx";
+import Menu from "./components/Menu.jsx";
+import { useState } from "react";
 
 const App = () => {
+  const [showMenu, setShowMenu] = useState(false);
   return (
     <div className="relative w-full min-h-screen bg-(--bg) overflow-hidden flex flex-col">
-      <Header />
+      <Header showMenu={showMenu} setShowMenu={setShowMenu} />
+      <Menu showMenu={showMenu} />
       <Hero />
-      {/* <div className="absolute top-1/2 left-1/2 -translate-1/2 w-150 aspect-square rounded-full bg-[radial-gradient(circle,var(--primary)_0%,transparent_65%)]"></div> */}
-      <Footer />
+      {/* <Footer /> */}
     </div>
   );
 };
